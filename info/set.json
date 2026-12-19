@@ -1,0 +1,13 @@
+{
+  "id": "400-dark-transparent",
+  "title": "400x240 dark transparent",
+  "size": "400x240",
+  "logoArea": "370x210",
+  "type": "dark",
+  "background": "transparent",
+  "sample": "prosieben.png",
+  "files": 11700,
+  "updated": "2026-12-19T10:31:52Z",
+  "source": "picons/picons + PiconBrowser/extra-logos",
+  "status": "active"
+}
